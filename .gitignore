@@ -1,0 +1,14 @@
+# Keep brain/self/ private — do not commit personal journal/goals unless you want to
+# brain/self/journal/
+# brain/self/goals.md
+# brain/self/profile.md
+
+# Exclude large PDF papers from git (track them locally only)
+brain/raw/papers/*.pdf
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+*.swp
