@@ -67,7 +67,6 @@ Claude will read your goals, search for free resources, write wiki articles, and
 | `/lint` | Health-checks the wiki: orphans, gaps, stale index, duplicates |
 | `/reflect [notes]` | Writes today's journal entry: decisions, what worked, open loops |
 | `/review [weekly\|monthly\|quarterly]` | Progress review from journals + goals |
-| `/ngo <url>` | Profiles an NGO or nonprofit from its website |
 
 ---
 
@@ -77,8 +76,7 @@ Claude will read your goals, search for free resources, write wiki articles, and
 brain/
 ├── CLAUDE.md          ← operating manual (read this first)
 ├── wiki/              ← agent-written knowledge articles
-│   ├── INDEX.md       ← one line per article; always current
-│   └── ngo/           ← NGO profiles (excluded from /assess)
+│   └── INDEX.md       ← one line per article; always current
 ├── raw/               ← source material — APPEND-ONLY
 │   └── inbox/         ← drop anything here: links, notes, PDFs
 ├── self/              ← your personal model (keep private)
